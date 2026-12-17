@@ -329,9 +329,9 @@ import PyART_tools as pyt
 
 ### USER INPUTS #######################################################
 
-filepath = '/media/seagate1/unitemm/KFSD2023.01.03/'
+filepath = ''
 
-output_path = '/media/seagate1/inw/evan_mcwhirt/KFSD2023.01.03out/'
+output_path = ''
 
 # Grid configuration
 grid_resolution = 500  # meters
